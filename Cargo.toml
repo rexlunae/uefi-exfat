@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["UEFI exFAT Contributors"]
 description = "An exFAT driver for UEFI written in Rust"
-license = "MIT OR Apache-2.0"
+license-file = "LICENSE"
 repository = "https://github.com/rexlunae/uefi-exfat"
 
 [lib]

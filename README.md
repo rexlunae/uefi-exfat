@@ -160,7 +160,7 @@ Contributions are welcome! Areas for improvement include:
 
 ## License
 
-This project is dual-licensed under MIT OR Apache-2.0.
+This project is licensed under the MITNC License — see [LICENSE](LICENSE).
 
 ## References
 
